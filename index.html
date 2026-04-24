@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">ADDYA<span class="dot">.</span></div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="hero__tag">— Portfolio 2026</p>
+      <h1 class="hero__name">
+        Addya<br /><span class="hero__name--accent">Swaroop</span>
+      </h1>
+      <p class="hero__role">Aspiring Software Engineer &amp; Graphic Designer</p>
+      <p class="hero__bio">
+       B.Tech CSE first year student building skills in problem-solving and graphic design, focused on creating clean and meaningful digital experiences.
+      </p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn btn--primary">View Work</a>
+        <a href="#contact" class="btn btn--ghost">Let's Talk</a>
+      </div>
+    </div>
+
+    <!-- Photo placeholder -->
+    <div class="hero__photo-wrap">
+      <div class="photo-placeholder hero__photo">
+        <span>Photo</span>
+      </div>
+      <div class="hero__photo-bg"></div>
+    </div>
+
+    <div class="hero__scroll-hint">Scroll ↓</div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about__grid">
+        <div class="about__photo-col">
+          <div class="photo-placeholder about__photo">
+            <span>Photo</span>
+          </div>
+        </div>
+        <div class="about__text-col">
+          <h2 class="section-title">A little about me</h2>
+          <p>
+            <!-- Hi! I'm <strong>Your Name</strong>, a developer based in [City, Country].
+            I specialize in building modern web applications using cutting-edge
+            technologies. I'm passionate about clean code, thoughtful UI, and
+            delivering results that make an impact. -->
+            Hi! I'm <strong>Addya Swaroop</strong>, a CSE student learning to turn ideas into both logic and visuals.
+While I build my foundation in programming and problem-solving, I'm also exploring graphic design to create clean and meaningful digital experiences.
+Always curious, always learning.
+          </p>
+          <p>
+            When I'm not coding, you'll find me painting, singing,
+            or exploring new places.
+          </p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">3+</span>
+              <span class="stat__label">Years Exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">20+</span>
+              <span class="stat__label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">10+</span>
+              <span class="stat__label">Clients</span>
+            </div>
+          </div>
+          <a href="resume.pdf" class="btn btn--primary" target="_blank">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title">What I work with</h2>
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">⚛️</div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>React / Next.js</li>
+            <li>HTML5 / CSS3</li>
+            <li>JavaScript / TypeScript</li>
+            <li>Tailwind CSS</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">🛠️</div>
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js / Express</li>
+            <li>Python / Django</li>
+            <li>REST APIs / GraphQL</li>
+            <li>PostgreSQL / MongoDB</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">☁️</div>
+          <h3>Tools & Cloud</h3>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>Docker / CI/CD</li>
+            <li>AWS / Firebase</li>
+            <li>Figma / Adobe XD</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">03 — Projects</div>
+      <h2 class="section-title">Selected Work</h2>
+      <div class="projects__grid">
+
+        <!-- Project Card 1 -->
+        <article class="project-card">
+          <div class="project-card__img-wrap" >
+            <img src="images/Screenshot 2026-04-24 114653.png" alt="project screenshot" class="photo-placeholder project-card__img">
+            <!-- <span>Project Screenshot</span> -->
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span>
+              <!-- <span>MongoDB</span>/ -->
+            </div>
+            <h3>Gentle Monster Homepage</h3>
+            <p>homepage clone of https://www.gentlemonster.com/int/en </p>
+            <div class="project-card__links">
+              <a href="https://addya-swaroop.github.io/addya-swaroop.github..io/" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="https://github.com/Addya-Swaroop/addya-swaroop.github..io" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Project Card 1 -->
+         <a href="clicks1/click.html" class="project-card-link">
+        <article class="project-card">
+          <div class="project-card__img-wrap" >
+            <img src="images/space.png" alt="project screenshot" class="photo-placeholder project-card__img">
+            <!-- <span>Project Screenshot</span> -->
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>CANVA</span>
+              <!-- <span>MongoDB</span>/ -->
+            </div>
+            <h3>She Carries the Cosmos</h3>
+            <p>Through her gaze, the cosmos unfolds—reminding us that what we seek in the universe often lives within ourselves.</p>
+            <div class="project-card__links">
+              <a href="https://addya-swaroop.github.io/addya-swaroop.github..io/" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="https://www.behance.net/gallery/247523639/She-Carries-the-Cosmos" class="btn btn--sm btn--ghost">Behance.</a>
+            </div>
+          </div>
+        </article>
+      </a>
+
+        <!-- Project Card 2 -->
+        <article class="project-card">
+          <div class="project-card__img-wrap">
+            <img src="images/ATONEMENT.png" alt="project screenshot" class="photo-placeholder project-card__img">
+            <!-- <span>Project Screenshot</span> -->
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span>
+            </div>
+            <h3>Project Title Two</h3>
+            <p>A brief description of this project. What problem did it solve, who used it, and what was the outcome.</p>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card">
+          <div class="project-card__img-wrap">
+            <img src="images/you only see what i show you.png" alt="project screenshot" class="photo-placeholder project-card__img">
+            <!-- <span>Project Screenshot</span> -->
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>Python</span><span>Django</span><span>AWS</span>
+            </div>
+            <h3>Project Title Three</h3>
+            <p>A brief description of this project. What problem did it solve, who used it, and what was the outcome.</p>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 4 -->
+        <article class="project-card">
+          <div class="project-card__img-wrap">
+            <img src="images/Beauty Brain Bitches.png" alt="project screenshot" class="photo-placeholder project-card__img">
+            <!-- <span>Project Screenshot</span> -->
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>Vue.js</span><span>Firebase</span><span>Docker</span>
+            </div>
+            <h3>Project Title Four</h3>
+            <p>A brief description of this project. What problem did it solve, who used it, and what was the outcome.</p>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">04 — Contact</div>
+      <h2 class="section-title">Let's build something</h2>
+      <p class="contact__sub">
+        Have a project in mind, or just want to say hi? My inbox is always open.
+      </p>
+
+      <div class="contact__layout">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message →</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+
+        <div class="contact__info">
+          <div class="contact__info-item">
+            <span class="contact__info-label">Email</span>
+            <a href="mailto:you@example.com">you@example.com</a>
+          </div>
+          <div class="contact__info-item">
+            <span class="contact__info-label">Location</span>
+            <span>City, Country</span>
+          </div>
+          <div class="contact__socials">
+            <a href="#" class="social-link" target="_blank" aria-label="GitHub">GH</a>
+            <a href="#" class="social-link" target="_blank" aria-label="LinkedIn">LI</a>
+            <a href="#" class="social-link" target="_blank" aria-label="Twitter">TW</a>
+            <a href="#" class="social-link" target="_blank" aria-label="Instagram">IG</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__logo">YN<span class="dot">.</span></span>
+      <span class="footer__copy">© 2026 Your Name. All rights reserved.</span>
+      <a href="#home" class="footer__top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
