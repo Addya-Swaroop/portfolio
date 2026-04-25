@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
@@ -32,7 +33,7 @@
       <h1 class="hero__name">
         Addya<br /><span class="hero__name--accent">Swaroop</span>
       </h1>
-      <p class="hero__role">Aspiring Software Engineer &amp; Graphic Designer</p>
+      <div class="role"><p class="hero__role">Aspiring Software Engineer &amp; Graphic Designer</p></div>
       <p class="hero__bio">
        B.Tech CSE first year student building skills in problem-solving and graphic design, focused on creating clean and meaningful digital experiences.
       </p>
@@ -45,7 +46,8 @@
     <!-- Photo placeholder -->
     <div class="hero__photo-wrap">
       <div class="photo-placeholder hero__photo">
-        <span>Photo</span>
+        <!-- <span>Photo</span> -->
+         <img src="images/addya.jpeg" alt="Your photo">
       </div>
       <div class="hero__photo-bg"></div>
     </div>
@@ -80,16 +82,16 @@ Always curious, always learning.
           </p>
           <div class="about__stats">
             <div class="stat">
-              <span class="stat__num">3+</span>
-              <span class="stat__label">Years Exp.</span>
+              <span class="stat__num">1<sub style="font-size: 1.5rem;">st</sub></span>
+              <span class="stat__label">year B.tech</span>
             </div>
             <div class="stat">
-              <span class="stat__num">20+</span>
+              <span class="stat__num">5+</span>
               <span class="stat__label">Projects</span>
             </div>
             <div class="stat">
-              <span class="stat__num">10+</span>
-              <span class="stat__label">Clients</span>
+              <span class="stat__num"><i class="fa-solid fa-infinity"></i></span>
+              <span class="stat__label">learning</span>
             </div>
           </div>
           <a href="resume.pdf" class="btn btn--primary" target="_blank">Download CV</a>
@@ -168,9 +170,29 @@ Always curious, always learning.
             </div>
           </div>
         </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card">
+          <div class="project-card__img-wrap" >
+            <img src="images/Screenshot 2026-04-24 114653.png" alt="project screenshot" class="photo-placeholder project-card__img">
+            <!-- <span>Project Screenshot</span> -->
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span>
+              <!-- <span>MongoDB</span>/ -->
+            </div>
+            <h3>Gentle Monster Homepage</h3>
+            <p>homepage clone of https://www.gentlemonster.com/int/en </p>
+            <div class="project-card__links">
+              <a href="https://addya-swaroop.github.io/addya-swaroop.github..io/" class="btn btn--sm btn--primary">Live Demo</a>
+              <a href="https://github.com/Addya-Swaroop/addya-swaroop.github..io" class="btn btn--sm btn--ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
         
-        <!-- Project Card 1 -->
-         <a href="clicks1/click.html" class="project-card-link">
+        <!-- Project Card 3 -->
+        
         <article class="project-card">
           <div class="project-card__img-wrap" >
             <img src="images/space.png" alt="project screenshot" class="photo-placeholder project-card__img">
@@ -191,7 +213,7 @@ Always curious, always learning.
         </article>
       </a>
 
-        <!-- Project Card 2 -->
+        <!-- Project Card 4 -->
         <article class="project-card">
           <div class="project-card__img-wrap">
             <img src="images/ATONEMENT.png" alt="project screenshot" class="photo-placeholder project-card__img">
@@ -210,7 +232,7 @@ Always curious, always learning.
           </div>
         </article>
 
-        <!-- Project Card 3 -->
+        <!-- Project Card 5 -->
         <article class="project-card">
           <div class="project-card__img-wrap">
             <img src="images/you only see what i show you.png" alt="project screenshot" class="photo-placeholder project-card__img">
@@ -229,7 +251,7 @@ Always curious, always learning.
           </div>
         </article>
 
-        <!-- Project Card 4 -->
+        <!-- Project Card 6 -->
         <article class="project-card">
           <div class="project-card__img-wrap">
             <img src="images/Beauty Brain Bitches.png" alt="project screenshot" class="photo-placeholder project-card__img">
@@ -289,10 +311,17 @@ Always curious, always learning.
             <span>City, Country</span>
           </div>
           <div class="contact__socials">
-            <a href="#" class="social-link" target="_blank" aria-label="GitHub">GH</a>
-            <a href="#" class="social-link" target="_blank" aria-label="LinkedIn">LI</a>
-            <a href="#" class="social-link" target="_blank" aria-label="Twitter">TW</a>
-            <a href="#" class="social-link" target="_blank" aria-label="Instagram">IG</a>
+            <a href="#" class="social-link" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-link" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" target="_blank" aria-label="pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#" class="social-link" target="_blank" aria-label="behnace"><i class="fa-brands fa-behance"></i></a>
+            <a href="#" class="social-link" target="_blank" aria-label="instagram"><i class="fa-brands fa-instagram"></i></a>
+
+            <a href="#" class="social-link" target="_blank" aria-label="mail"><i class="fa-regular fa-envelope"></i></a>
+            
+            
+            
+
           </div>
         </div>
       </div>

@@ -150,9 +150,9 @@ function initContactForm() {
 /* ── Typed text effect in hero (optional) ── */
 function initTyped() {
   const roles = [
-    'Full Stack Developer',
-    'UI/UX Designer',
-    'Open Source Contributor',
+    'bachelors CSE 1st year',
+    'Aspiring Graphic Designer',
+    'Front End Development',
     'Problem Solver',
   ];
   const el = document.querySelector('.hero__role');
